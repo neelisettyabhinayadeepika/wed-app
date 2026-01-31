@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "deepika",
+      "email": "deepika@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "name": "Abhi",
+      "email": "Abhi@gamil.com",
+      "password": "1234"
+    },
+    {
+      "id": "c330",
+      "name": "A",
+      "email": "A@gmail.com",
+      "password": "0987"
+    },
+    {
+      "id": "aa44",
+      "name": "E",
+      "email": "E@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "ced1",
+      "name": "Abhinaya",
+      "email": "abhinaya@gmail.com",
+      "password": "09876"
+    }
+  ]
+}
